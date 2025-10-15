@@ -1,0 +1,8 @@
+# ignore result or log file
+*.txt
+# ignore subdirectory
+/**/
+# ignore yolov5 model file
+
+*.pt
+
